@@ -147,7 +147,7 @@ services:
       retries: 3
   phpmyadmin:
     restart: always
-    image: phpmyadmin:5.2.3@sha256:9e915766488a0f603183367a4b51f5db6309ea801f3eaa25138a83815772b14f
+    image: phpmyadmin:5.2.3@sha256:fdc649bd0f1aeef696807e6fe26fb727ccb82aea8505cf2740719b0132ab4fcd
     ports:
     - "${WT_PMA_PORT:-8310}:80"
     environment:
